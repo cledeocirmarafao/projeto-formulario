@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="src/assets/images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./src/css/reset.css" />
+    <link rel="stylesheet" href="./src/css/variables.css" />
+    <link rel="stylesheet" href="./src/css/style.css" />
+    <link rel="stylesheet" href="./src/css/responsive.css">
+
+    <title>Projeto Validação de Formulário</title>
+  </head>
+  <body>
+    <main class="container">
+      <article class="informacao">
+        <h1 class="titulo">
+          Ficou com dúvida? <br />
+          Nos mande uma mensagem!
+        </h1>
+
+        <p class="duvidas">
+          caso tenha ficado com qualquer dúvida basta nos mandar uma mensagem e
+          entraremos em contato em menos de 24h.
+        </p>
+      </article>
+      <!-- método get pra não ficar atualizando a página a cada enviar -->
+      <form method="get" id="formulario" class="formulario" aria-label="formulário">
+        <input type="text" placeholder="Nome completo *" class="inputs selecionado" aria-label="digite seu nome"/>
+        <p class="obrigatorio">campo obrigatório</p>
+        <input type="email" placeholder="Email *" class="inputs selecionado"  aria-label="digite seu email"/>
+        <p class="obrigatorio">campo obrigatório</p>
+        <input type="text" placeholder="Telefone *" class="inputs selecionado"  aria-label="digite seu telefone"/>
+        <p class="obrigatorio">campo obrigatório</p>
+        <textarea placeholder="Mensagem *" class="mensagem selecionado"  aria-label="digite sua mensagem"></textarea>
+        <p class="obrigatorio">campo obrigatório</p>
+
+        <span class="paragrafo" aria-label="preencha todos os campos">* Campos obrigatórios</span>
+
+       <button type="submit" title="Enviar" class="enviar" aria-label="clique para enviar"/>Enviar 
+       </button>
+      </form>
+      <script src="src/javascript/index.js"></script>
+    </main>
+  </body>
+</html>

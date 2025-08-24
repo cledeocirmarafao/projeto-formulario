@@ -1,0 +1,5 @@
+:root{
+    --submit: hsla(151, 59%, 52%, 1);
+    --invalid: hsla(0, 91%, 57%, 1);
+    --checked: hsla(133, 100%, 38%, 1);
+}
